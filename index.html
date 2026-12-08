@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Dev For Store is your home for great Android apps — all in one place. Discover new apps, download them fast, and read honest reviews from real users.">
+  <meta name="theme-color" content="#070b18">
+  <meta property="og:title" content="Dev For Store — Your favourite apps, all in one place">
+  <meta property="og:description" content="Discover new apps, download them fast, and read honest reviews from real users. Developers can publish their apps, share upcoming releases, and grow with fair rankings.">
   <title>Dev For Store — Your favourite apps, all in one place</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="assets/logo.png">
@@ -12,7 +15,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#">
+      <a class="brand" href="#top">
         <img class="brand-logo" src="assets/logo.png" alt="Dev For Store logo" width="40" height="40">
         <span class="brand-name">Dev For Store</span>
       </a>
@@ -25,74 +28,78 @@
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- Hero -->
     <section class="hero">
       <div class="wrap hero-inner">
-        <img class="hero-logo" src="assets/logo.png" alt="Dev For Store logo" width="96" height="96">
-        <h1>Dev For Store</h1>
-        <p class="tagline">Your favourite apps, all in one place.</p>
-        <p class="version-badge">Version 1.5</p>
-        <p class="intro">Dev For Store is your home for great Android apps — all in one place. Discover new apps, download them fast, and read honest reviews from real users. Developers can publish their apps, share upcoming releases, and grow with fair rankings. No fake ratings. No fake downloads. Just real apps from real developers.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://t.me/Android_Dev_Z">Download on Telegram</a>
-          <a class="btn btn-secondary" href="https://apkpure.com/p/com.cotg.devforstore">APKPure</a>
+        <div class="hero-copy">
+          <img class="hero-logo" src="assets/logo.png" alt="Dev For Store logo" width="96" height="96">
+          <h1>Dev For Store</h1>
+          <p class="tagline">Your favourite apps, all in one place.</p>
+          <p class="version-badge">Version 1.5</p>
+          <p class="intro">Dev For Store is your home for great Android apps — all in one place. Discover new apps, download them fast, and read honest reviews from real users. Developers can publish their apps, share upcoming releases, and grow with fair rankings. No fake ratings. No fake downloads. Just real apps from real developers.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://t.me/Android_Dev_Z">Download on Telegram</a>
+            <a class="btn btn-secondary" href="https://apkpure.com/p/com.cotg.devforstore">APKPure</a>
+          </div>
+          <p class="store-note">The APKPure listing is under review and coming soon.</p>
         </div>
-        <p class="store-note">The APKPure listing is under review and coming soon.</p>
-        <img class="hero-banner" src="assets/banner.png" alt="Dev For Store banner" width="1120" height="560">
+        <div class="hero-visual">
+          <img class="hero-banner" src="assets/banner.png" alt="Dev For Store banner" width="1120" height="560" fetchpriority="high">
+        </div>
       </div>
     </section>
 
     <!-- Features -->
     <section id="features" class="features">
       <div class="wrap">
-        <h2>Features</h2>
-        <p class="section-sub">Everything a mobile developer and an app lover needs, in one store.</p>
+        <h2 class="reveal">Features</h2>
+        <p class="section-sub reveal">Everything a mobile developer and an app lover needs, in one store.</p>
         <div class="feature-grid">
 
-          <article class="feature-card">
-            <img src="assets/screenshot-splash.jpg" alt="Dev For Store splash screen" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-splash.jpg" alt="Dev For Store splash screen" width="939" height="1669" loading="lazy" decoding="async">
             <h3>Upcoming Releases</h3>
             <p>Post a teaser with screenshots and banner. Your APK goes live automatically at release time, with a live countdown and Notify Me.</p>
           </article>
 
-          <article class="feature-card">
-            <img src="assets/screenshot-detail.jpg" alt="App detail page with reviews" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-detail.jpg" alt="App detail page with reviews" width="939" height="1669" loading="lazy" decoding="async">
             <h3>Verified Reviews</h3>
             <p>One review per user, only after real use. Honest reviews from real users — no fake ratings.</p>
           </article>
 
-          <article class="feature-card">
-            <img src="assets/screenshot-tiers.jpg" alt="The five developer tiers" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-tiers.jpg" alt="The five developer tiers" width="939" height="1669" loading="lazy" decoding="async">
             <h3>Title Coupons</h3>
             <p>Earn a title and get a coupon to promote one of your apps for 1 day.</p>
           </article>
 
-          <article class="feature-card">
-            <img src="assets/screenshot-leaderboard.jpg" alt="Developer leaderboard" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-leaderboard.jpg" alt="Developer leaderboard" width="939" height="1669" loading="lazy" decoding="async">
             <h3>Fair Rankings</h3>
             <p>A developer leaderboard with 5 titles, from Sparksmith to Singularity Mythic. Rankings are based on real downloads, apps and ratings.</p>
           </article>
 
-          <article class="feature-card">
-            <img src="assets/screenshot-detail.jpg" alt="App detail page with APK X-Ray" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-detail.jpg" alt="App detail page with APK X-Ray" width="939" height="1669" loading="lazy" decoding="async">
             <h3>APK X-Ray</h3>
             <p>An on-device check of trackers and permissions before you install.</p>
           </article>
 
-          <article class="feature-card">
-            <img src="assets/screenshot-home.jpg" alt="Home screen with trending apps" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-home.jpg" alt="Home screen with trending apps" width="939" height="1669" loading="lazy" decoding="async">
             <h3>Fast Downloads</h3>
             <p>Auto-retry when the connection drops, and a true cancel that really stops the download.</p>
           </article>
 
-          <article class="feature-card">
-            <img src="assets/screenshot-upload.jpg" alt="Developer Upload Studio" loading="lazy">
+          <article class="feature-card reveal">
+            <img src="assets/screenshot-upload.jpg" alt="Developer Upload Studio" width="939" height="1669" loading="lazy" decoding="async">
             <h3>Upload Studio</h3>
             <p>Publish a new app, ship an update, or schedule an upcoming release — all from one place.</p>
           </article>
 
-          <article class="feature-card feature-card-text">
+          <article class="feature-card feature-card-text reveal">
             <h3>Upload &amp; Update Notifications</h3>
             <p>Get notified when an app you follow is published or updated, so you never miss a release.</p>
           </article>
@@ -104,35 +111,74 @@
     <!-- Apps on the store -->
     <section id="apps" class="apps">
       <div class="wrap">
-        <h2>Apps on the Store</h2>
-        <p class="section-sub">Real apps from real developers.</p>
-        <ul class="app-list">
-          <li><span class="app-name">Dev For Store</span><span class="app-version">v1.5</span></li>
-          <li><span class="app-name">Videos Resizer Z</span><span class="app-version">v1.0.0</span></li>
-          <li><span class="app-name">Pro Logcat</span><span class="app-version">v1.0.12</span></li>
-          <li><span class="app-name">AetherUI</span><span class="app-version">v1.0</span></li>
-          <li><span class="app-name">A Dev Uninstaller</span><span class="app-version">v1.0</span></li>
-          <li><span class="app-name">AB Music</span><span class="app-version">v3.1</span></li>
-          <li><span class="app-name">MediaVault</span><span class="app-version">v1.0</span></li>
-          <li><span class="app-name">NEXA AI</span><span class="app-version">v2.4.1</span></li>
-        </ul>
+        <h2 class="reveal">Apps on the Store</h2>
+        <p class="section-sub reveal">Real apps from real developers.</p>
+        <div class="app-search reveal">
+          <label class="visually-hidden" for="app-search">Search apps</label>
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+          <input id="app-search" type="search" placeholder="Search apps&hellip;" autocomplete="off">
+        </div>
+        <p class="app-count" id="app-count" aria-live="polite">8 apps</p>
+        <div class="app-grid" id="app-grid">
+          <article class="app-card reveal" data-name="Dev For Store">
+            <span class="app-icon" aria-hidden="true">D</span>
+            <span class="app-name">Dev For Store</span>
+            <span class="app-version">v1.5</span>
+          </article>
+          <article class="app-card reveal" data-name="Videos Resizer Z">
+            <span class="app-icon" aria-hidden="true">V</span>
+            <span class="app-name">Videos Resizer Z</span>
+            <span class="app-version">v1.0.0</span>
+          </article>
+          <article class="app-card reveal" data-name="Pro Logcat">
+            <span class="app-icon" aria-hidden="true">P</span>
+            <span class="app-name">Pro Logcat</span>
+            <span class="app-version">v1.0.12</span>
+          </article>
+          <article class="app-card reveal" data-name="AetherUI">
+            <span class="app-icon" aria-hidden="true">A</span>
+            <span class="app-name">AetherUI</span>
+            <span class="app-version">v1.0</span>
+          </article>
+          <article class="app-card reveal" data-name="A Dev Uninstaller">
+            <span class="app-icon" aria-hidden="true">A</span>
+            <span class="app-name">A Dev Uninstaller</span>
+            <span class="app-version">v1.0</span>
+          </article>
+          <article class="app-card reveal" data-name="AB Music">
+            <span class="app-icon" aria-hidden="true">A</span>
+            <span class="app-name">AB Music</span>
+            <span class="app-version">v3.1</span>
+          </article>
+          <article class="app-card reveal" data-name="MediaVault">
+            <span class="app-icon" aria-hidden="true">M</span>
+            <span class="app-name">MediaVault</span>
+            <span class="app-version">v1.0</span>
+          </article>
+          <article class="app-card reveal" data-name="NEXA AI">
+            <span class="app-icon" aria-hidden="true">N</span>
+            <span class="app-name">NEXA AI</span>
+            <span class="app-version">v2.4.1</span>
+          </article>
+        </div>
+        <p class="app-empty" id="app-empty" hidden>No apps found &mdash; try a different search.</p>
       </div>
     </section>
 
     <!-- Review quote -->
     <section id="reviews" class="reviews">
       <div class="wrap">
-        <h2>What Developers Say</h2>
-        <blockquote class="quote-card">
+        <h2 class="reveal">What Developers Say</h2>
+        <blockquote class="quote-card reveal">
           <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
           <p class="quote-text">&ldquo;best app for publishing apks&rdquo;</p>
           <p class="quote-author">— Arman Official, 5-star review</p>
         </blockquote>
-        <div class="cta-row cta-row-bottom">
+        <div class="cta-row cta-row-bottom reveal">
           <a class="btn btn-primary" href="https://t.me/Android_Dev_Z">Download on Telegram</a>
           <a class="btn btn-secondary" href="https://apkpure.com/p/com.cotg.devforstore">APKPure</a>
         </div>
-        <p class="store-note">The APKPure listing is under review and coming soon.</p>
+        <p class="store-note reveal">The APKPure listing is under review and coming soon.</p>
       </div>
     </section>
   </main>
@@ -146,5 +192,8 @@
     </div>
   </footer>
 
+  <button class="to-top" type="button" aria-label="Back to top">&#8593;</button>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
